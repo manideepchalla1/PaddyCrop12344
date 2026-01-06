@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutEditProfileRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Top green bar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarEditProfile"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@color/brand_green"
+        app:title="@string/title_edit_profile"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_arrow_back_24"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollEditProfile"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintTop_toBottomOf="@id/toolbarEditProfile"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutEditProfileContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="22dp">
+
+            <!-- Avatar (big circle) -->
+            <FrameLayout
+                android:id="@+id/layoutAvatarWrapper"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/ivEditProfileAvatar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/cd_profile_photo"
+                    android:src="@drawable/ic_profile"
+                    app:civ_border_width="4dp"
+                    app:civ_border_color="#FFFFFFFF"
+                    android:background="@android:color/white" />
+
+                <!-- Camera FAB overlay -->
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/fabChangePhoto"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="@string/cd_change_photo"
+                    app:backgroundTint="@color/brand_green"
+                    app:srcCompat="@drawable/ic_camera"
+                    app:tint="@android:color/white"
+                    app:elevation="8dp" />
+            </FrameLayout>
+
+            <!-- Full Name label -->
+            <TextView
+                android:id="@+id/tvLabelFullName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/label_full_name"
+                android:textColor="@color/brand_green_dark"
+                android:textSize="22sp"
+                app:layout_constraintTop_toBottomOf="@id/layoutAvatarWrapper"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Full Name input -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardFullName"
+                style="@style/Widget.ProfileInputCard"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/tvLabelFullName"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <EditText
+                    android:id="@+id/etFullName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/hint_full_name"
+                    android:inputType="textPersonName"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:text="@string/sample_profile_name"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:importantForAutofill="yes" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Village label -->
+            <TextView
+                android:id="@+id/tvLabelVillage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/label_village"
+                android:textColor="@color/brand_green_dark"
+                android:textSize="22sp"
+                app:layout_constraintTop_toBottomOf="@id/cardFullName"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Village input -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardVillage"
+                style="@style/Widget.ProfileInputCard"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/tvLabelVillage"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <EditText
+                    android:id="@+id/etVillage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/hint_village"
+                    android:inputType="textCapWords"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:text="@string/sample_village"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:importantForAutofill="yes" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- District label -->
+            <TextView
+                android:id="@+id/tvLabelDistrict"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/label_district"
+                android:textColor="@color/brand_green_dark"
+                android:textSize="22sp"
+                app:layout_constraintTop_toBottomOf="@id/cardVillage"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- District input -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardDistrict"
+                style="@style/Widget.ProfileInputCard"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toBottomOf="@id/tvLabelDistrict"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <EditText
+                    android:id="@+id/etDistrict"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/hint_district"
+                    android:inputType="textCapWords"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:text="@string/sample_district"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:importantForAutofill="yes" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Save button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveChanges"
+                android:layout_width="0dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="34dp"
+                android:text="@string/action_save_changes"
+                android:textAllCaps="false"
+                android:textSize="20sp"
+                android:fontFamily="sans-serif-bold"
+                android:textColor="@android:color/white"
+                app:backgroundTint="@color/brand_green"
+                app:cornerRadius="32dp"
+                android:elevation="8dp"
+                app:layout_constraintTop_toBottomOf="@id/cardDistrict"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

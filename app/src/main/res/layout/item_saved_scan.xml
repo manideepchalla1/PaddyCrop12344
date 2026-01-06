@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardSavedScan"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="18dp"
+    app:cardBackgroundColor="@android:color/white"
+    app:cardCornerRadius="26dp"
+    app:cardElevation="6dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutSavedScanItemRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <ImageView
+            android:id="@+id/ivScanThumb"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:background="@drawable/bg_thumb_rounded"
+            android:contentDescription="@string/cd_scan_thumbnail"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_preview_placeholder"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/tvScanTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/sample_rice_blast"
+            android:textColor="@color/brand_green_dark"
+            android:textSize="22sp"
+            app:layout_constraintStart_toEndOf="@id/ivScanThumb"
+            app:layout_constraintTop_toTopOf="@id/ivScanThumb"
+            app:layout_constraintEnd_toStartOf="@id/ivChevron" />
+
+        <LinearLayout
+            android:id="@+id/layoutScanDateRow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toEndOf="@id/ivScanThumb"
+            app:layout_constraintTop_toBottomOf="@id/tvScanTitle"
+            app:layout_constraintEnd_toStartOf="@id/ivChevron">
+
+            <ImageView
+                android:id="@+id/ivCalendar"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/cd_calendar"
+                android:src="@drawable/ic_calendar_month"
+                app:tint="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tvScanDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:fontFamily="sans-serif"
+                android:text="@string/sample_scan_date_1"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvRiskChip"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_chip_risk_high"
+            android:fontFamily="sans-serif-bold"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="@string/risk_high"
+            android:textColor="@color/risk_high_text"
+            android:textSize="16sp"
+            app:layout_constraintStart_toEndOf="@id/ivScanThumb"
+            app:layout_constraintTop_toBottomOf="@id/layoutScanDateRow" />
+
+        <!-- Hide this for Healthy item using adapter: GONE -->
+        <!-- or change background/text for Medium risk -->
+        <ImageView
+            android:id="@+id/ivChevron"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:contentDescription="@string/cd_open_details"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="#B0B0B0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

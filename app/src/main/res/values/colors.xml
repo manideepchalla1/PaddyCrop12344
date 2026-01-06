@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App surfaces/backgrounds -->
+    <color name="bg_surface">#F6F7F7</color>
+    <color name="home_bg">#F6F6F6</color>
+
+    <!-- Brand -->
+    <color name="brand_green">#2E7D32</color>
+    <color name="brand_green_dark">#1B5E20</color>
+    <color name="brand_green_10">#1A1F6B3B</color>
+    <color name="brand_green_40">#661F6B3B</color>
+
+    <!-- Hero -->
+    <color name="hero_green_start">#2E7D32</color>
+    <color name="hero_green_end">#54B15C</color>
+
+    <!-- Text (keep single source of truth) -->
+    <color name="text_primary">#1F2121</color>
+    <color name="text_secondary">#6F6F6F</color>
+    <color name="text_light">#A7A9A9</color>
+
+    <!-- Camera -->
+    <color name="camera_bg_dark">#070C16</color>
+    <color name="camera_preview_dim">#111826</color>
+    <color name="camera_bottom_bar">#000000</color>
+    <color name="overlay_black_80">#CC000000</color>
+
+    <!-- Capture -->
+    <color name="capture_green">#1DB954</color>
+    <color name="capture_green_light">#21C45B</color>
+    <color name="capture_gray_frame">#7E8796</color>
+
+    <!-- Option cards -->
+    <color name="option_card_bg">#FFFFFF</color>
+    <color name="option_icon_bg">#F2F4F6</color>
+    <color name="option_icon_tint">#4A4A4A</color>
+    <color name="chevron_tint">#B0B0B0</color>
+
+    <!-- Risk / severity -->
+    <color name="severity_high_text">#B83947</color>
+    <color name="risk_high_bg">#FCE4EC</color>
+    <color name="risk_high_text">#C62828</color>
+    <color name="risk_medium_text">#BF360C</color>
+    <color name="risk_medium_bg">#FFF3E0</color>
+
+    <!-- CTA -->
+    <color name="cta_green">#A8D88E</color>
+    <color name="cta_green_text">#1B5E20</color>
+
+    <!-- Misc -->
+    <color name="logout_red">#E53935</color>
+    <color name="input_border">#E0E0E0</color>
+
+    <!-- Icon palette (Home cards etc.) -->
+    <color name="icon_bg_blue">#DCEBFF</color>
+    <color name="icon_blue">#1E5BD9</color>
+
+    <color name="icon_bg_yellow">#FFF4B8</color>
+    <color name="icon_yellow">#A97912</color>
+
+    <color name="icon_bg_purple">#EFE3FF</color>
+    <color name="icon_purple">#7A2BD9</color>
+
+    <color name="icon_bg_mint">#D5F6EA</color>
+    <color name="icon_mint">#1C7C5B</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_ripple">#1A2E7D32</color>
+
+    <!-- Privacy policy / Terms screens -->
+    <color name="color_primary_green">#2D7A5E</color>
+    <color name="color_primary_dark_green">#1E5A45</color>
+
+    <color name="bg_primary_light">#FCFCF9</color>
+    <color name="bg_secondary">#FFFFFF</color>
+
+    <color name="accent_teal">#208C8D</color>
+    <color name="accent_teal_light">#32B8C6</color>
+
+    <color name="bullet_point">#626C7C</color>
+
+    <!-- ============================================
+         Fertilizer screen palette (unique names only)
+         ============================================ -->
+    <color name="surface_bg">#F3F5F7</color>
+
+    <!-- Toolbar header -->
+    <color name="green_header">@color/brand_green</color>
+    <color name="green_text_strong">@color/brand_green_dark</color>
+    <color name="green_soft_bg">#E8F5E9</color>
+    <color name="green_icon">@color/brand_green</color>
+
+    <!-- Blues -->
+    <color name="blue_icon">#1565C0</color>
+    <color name="blue_text_strong">#1E3A8A</color>
+    <color name="blue_soft_bg">#EAF2FF</color>
+    <color name="blue_chip_bg">#D6E8FF</color>
+
+    <!-- Oranges -->
+    <color name="orange_icon">#E65100</color>
+    <color name="orange_text_strong">#BF360C</color>
+    <color name="info_bg">#E9F5EE</color>
+    <color name="icon_circle_bg">#EFE6FF</color>
+
+
+
+
+        <color name="info_green_bg">#E9F5EE</color>
+
+        <color name="icon_orange">#F57C00</color>
+
+        <color name="info_blue_bg">#EAF2FF</color>
+        <color name="info_blue_text">#234A8B</color>
+    </resources>
+
+
+
+

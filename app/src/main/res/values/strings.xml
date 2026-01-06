@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================
+         APP BRANDING
+         ============================================ -->
+    <string name="app_name">PaddyCrop</string>
+
+    <!-- ============================================
+         LANGUAGE SELECTION SCREEN
+         ============================================ -->
+    <string name="select_language_title">Select Language</string>
+    <string name="select_language_subtitle">Choose your preferred language</string>
+    <string name="continue_cta">Continue</string>
+    <string name="cd_language_globe">Language selection</string>
+    <string name="cd_language_icon">Language icon</string>
+
+    <!-- Language Options -->
+    <string name="lang_english_short">E</string>
+    <string name="lang_english">English</string>
+    <string name="lang_telugu_short">తె</string>
+    <string name="lang_telugu_native">తెలుగు</string>
+    <string name="lang_telugu">Telugu</string>
+    <string name="lang_hindi_short">ह</string>
+    <string name="lang_hindi_native">हिंदी</string>
+    <string name="lang_hindi">Hindi</string>
+
+    <!-- ============================================
+         COMMON CONTENT DESCRIPTIONS
+         ============================================ -->
+    <string name="cd_back">Back</string>
+    <string name="cd_flash_toggle">Flash</string>
+    <string name="cd_open_gallery">Open gallery</string>
+    <string name="cd_capture_photo">Capture photo</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_navigate_back">Navigate back</string>
+
+    <!-- ============================================
+         HOME SCREEN
+         ============================================ -->
+    <string name="capture_hint_leaf">Take a close, clear photo of the paddy leaf</string>
+    <string name="hero_title">Improve Paddy Yield\nUsing AI</string>
+    <string name="hero_subtitle">Detect diseases early and protect your\nharvest</string>
+    <string name="scan_paddy_disease">Scan Paddy Disease</string>
+    <string name="other_options">Other Options</string>
+
+    <!-- Quick Action Cards -->
+    <string name="paddy_disease_info">Paddy Disease\nInfo</string>
+    <string name="solutions">Solutions</string>
+    <string name="fertilizer_guide">Fertilizer Guide</string>
+    <string name="saved_results">Saved Results</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content Descriptions - Home -->
+    <string name="cd_scan">Scan</string>
+    <string name="cd_disease_info">Paddy disease info</string>
+    <string name="cd_solutions">Solutions</string>
+    <string name="cd_fertilizer_guide">Fertilizer guide</string>
+    <string name="cd_saved_results">Saved results</string>
+
+    <!-- ============================================
+         LIBRARY SCREEN - DISEASE LIST
+         ============================================ -->
+    <string name="title_paddy_diseases">Paddy Diseases</string>
+    <string name="disease_type_fungal">Fungal</string>
+    <string name="disease_type_viral">Viral</string>
+    <string name="disease_type_bacterial">Bacterial</string>
+    <string name="severity_high">High</string>
+
+    <!-- Disease Names -->
+    <string name="disease_name_rice_blast">Rice Blast</string>
+    <string name="disease_name_tungro">Tungro Virus</string>
+    <string name="disease_name_blight">Bacterial Leaf\nBlight</string>
+
+    <!-- Content Descriptions - Diseases -->
+    <string name="cd_disease_rice_blast">Rice blast disease</string>
+    <string name="cd_disease_tungro">Tungro virus disease</string>
+    <string name="cd_disease_blight">Bacterial leaf blight disease</string>
+
+    <!-- ============================================
+         PREVIEW IMAGE SCREEN
+         ============================================ -->
+    <string name="title_preview_image">Preview Image</string>
+    <string name="hint_preview_image">Ensure the affected area is clearly visible\nand well-lit.</string>
+    <string name="action_retake">Retake</string>
+    <string name="action_identify_disease">Identify\nDisease</string>
+    <string name="cd_preview_image">Selected image preview</string>
+
+    <!-- ============================================
+         RESULT SCREEN
+         ============================================ -->
+    <string name="sample_rice_blast">Rice Blast</string>
+    <string name="severity_high_label">High Severity</string>
+    <string name="sample_accuracy">98% Accuracy</string>
+
+    <!-- Result Section Titles -->
+    <string name="title_symptoms_detected">Symptoms Detected</string>
+    <string name="title_recommended_treatment">Recommended Treatment</string>
+    <string name="subtitle_chemical_organic">Chemical &amp; Organic solutions</string>
+    <string name="title_prevention_tips">Prevention Tips</string>
+
+    <!-- Sample Symptoms -->
+    <string name="symptom_1">Diamond-shaped lesions on leaves</string>
+    <string name="symptom_2">Gray or white centers with brown borders</string>
+    <string name="symptom_3">Dried leaf tips</string>
+
+    <!-- Chemical Treatment -->
+    <string name="chemical_title">Chemical: Tricyclazole 75\nWP</string>
+    <string name="chemical_desc">Mix 0.6g per liter of water.\nSpray during early morning.</string>
+
+    <!-- Organic Treatment -->
+    <string name="organic_title">Organic: Pseudomonas</string>
+    <string name="organic_desc">Apply 10g/kg seed treatment or\nsoil application.</string>
+
+    <!-- Prevention Tips -->
+    <string name="tip_1">Use disease-free seeds</string>
+    <string name="tip_2">Avoid excess nitrogen\nfertilizer</string>
+    <string name="tip_3">Maintain proper water level</string>
+
+    <!-- Result Screen Actions -->
+    <string name="action_done">Done</string>
+    <string name="cd_result_image">Captured image</string>
+    <string name="cd_treatment">Treatment</string>
+    <string name="cd_prevention">Prevention</string>
+    <string name="cd_check">Check</string>
+
+    <!-- ============================================
+         SUCCESS SCREEN
+         ============================================ -->
+    <string name="title_account_created">Account Created\nSuccessfully!</string>
+    <string name="subtitle_account_created">Welcome to Paddy Doctor AI\nYour account is ready. Let\'s start\nprotecting your paddy crops!</string>
+    <string name="action_continue_to_login">Continue to Login</string>
+    <string name="footer_login_hint">You can now login with your credentials.</string>
+    <string name="cd_success_icon">Success</string>
+
+    <!-- ============================================
+         DISEASE DETAILS SCREEN
+         ============================================ -->
+    <string name="title_disease_details">Disease Details</string>
+    <string name="sample_fungal_disease">Fungal Disease</string>
+    <string name="risk_high">High Risk</string>
+
+    <!-- Detail Section Titles -->
+    <string name="title_symptoms">Symptoms</string>
+    <string name="title_causes">Causes</string>
+    <string name="title_solutions">Solutions</string>
+    <string name="title_prevention">Prevention</string>
+
+    <!-- Sample Symptoms Description -->
+    <string name="sample_symptoms_desc">Initial symptoms appear as white to gray-green lesions or spots with dark green borders. Older lesions become whitish or gray with necrotic borders.</string>
+
+    <!-- Causes -->
+    <string name="cause_1">High humidity and frequent rain</string>
+    <string name="cause_2">Excessive nitrogen fertilizer use</string>
+    <string name="cause_3">Presence of infected crop residue</string>
+
+    <!-- Solutions/Treatment -->
+    <string name="solution_1_title">Tricyclazole 75 WP</string>
+    <string name="solution_1_desc">Spray 0.6g/liter of water</string>
+    <string name="solution_2_title">Isoprothiolane 40 EC</string>
+    <string name="solution_2_desc">Spray 1.5ml/liter of water</string>
+
+    <!-- Prevention Methods -->
+    <string name="prevention_1">Use resistant varieties</string>
+    <string name="prevention_2">Avoid late planting</string>
+    <string name="prevention_3">Burn infected straw and stubble</string>
+
+    <!-- Content Descriptions - Disease Details -->
+    <string name="cd_disease_image">Disease image</string>
+    <string name="cd_symptoms">Symptoms</string>
+    <string name="cd_causes">Causes</string>
+
+    <!-- ============================================
+         LIBRARY - SAVED SCANS SCREEN
+         ============================================ -->
+    <string name="title_saved_scans">Saved Scans</string>
+    <string name="subtitle_saved_scans">Your scan history and results</string>
+    <string name="sample_scan_date_1">15 Oct 2024</string>
+
+    <!-- Scan Item Content Descriptions -->
+    <string name="cd_scan_thumbnail">Scan thumbnail</string>
+    <string name="cd_calendar">Scan date</string>
+    <string name="cd_open_details">Open details</string>
+    <string name="cd_scan_image">Scan image</string>
+
+    <!-- Scan Details -->
+    <string name="sample_scanned_on_date">Scanned on 15 Oct\n2024</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="sample_accuracy_percent">98%</string>
+
+    <!-- Treatment Applied Section -->
+    <string name="title_treatment_applied">Treatment Applied</string>
+    <string name="treatment_dose_sample">0.6g per liter of water</string>
+
+    <!-- Prevention Notes Section -->
+    <string name="title_prevention_notes">Prevention Notes</string>
+    <string name="prevention_note_1">Used disease-resistant seeds</string>
+    <string name="prevention_note_2">Reduced nitrogen fertilizer</string>
+    <string name="prevention_note_3">Improved field drainage</string>
+
+    <!-- Actions -->
+    <string name="action_view_disease_info">View Disease Info</string>
+    <string name="risk_high_2line">High\nRisk</string>
+
+    <!-- ============================================
+         PROFILE SCREEN
+         ============================================ -->
+    <string name="sample_profile_name">Ramu Farmer</string>
+    <string name="sample_profile_location">Vijayawada, Krishna District</string>
+    <string name="sample_profile_phone">+91 98765 43210</string>
+
+    <!-- Profile Options -->
+    <string name="label_saved_scans">Saved Scans</string>
+    <string name="label_edit_profile">Edit Profile</string>
+    <string name="label_settings">Settings</string>
+    <string name="label_help_faq">Help &amp; FAQ</string>
+    <string name="action_logout">Log Out</string>
+
+    <!-- Profile Content Descriptions -->
+    <string name="cd_profile_photo">Profile photo</string>
+    <string name="cd_profile_option_icon">Option icon</string>
+    <string name="cd_logout">Log out</string>
+
+    <!-- ============================================
+         EDIT PROFILE SCREEN
+         ============================================ -->
+    <string name="title_edit_profile">Edit Profile</string>
+    <string name="cd_change_photo">Change profile photo</string>
+
+    <!-- Edit Profile Form Fields -->
+    <string name="label_full_name">Full Name</string>
+    <string name="label_village">Village</string>
+    <string name="label_district">District</string>
+
+    <!-- Form Field Hints -->
+    <string name="hint_full_name">Enter full name</string>
+    <string name="hint_village">Enter village</string>
+    <string name="hint_district">Enter district</string>
+
+    <!-- Sample Data -->
+    <string name="sample_village">Vijayawada</string>
+    <string name="sample_district">Krishna</string>
+
+    <!-- Form Actions -->
+    <string name="action_save_changes">Save Changes</string>
+
+    <!-- ============================================
+         SETTINGS SCREEN
+         ============================================ -->
+    <string name="title_settings">Settings</string>
+
+    <!-- Preference Section -->
+    <string name="label_preferences">Preferences</string>
+    <string name="label_dark_mode">Dark Mode</string>
+    <string name="label_app_language">App Language</string>
+    <string name="value_language_english">English</string>
+
+    <!-- About Section -->
+    <string name="label_about">About</string>
+    <string name="label_privacy_policy">Privacy Policy</string>
+    <string name="label_terms_of_service">Terms of Service</string>
+
+    <string name="label_app_version">Paddy Doctor AI v1.0.0</string>
+    <string name="label_copyright">© 2024 All rights reserved</string>
+
+    <!-- Settings Content Descriptions -->
+    <string name="cd_settings_icon">Settings option</string>
+
+    <!-- ============================================
+         PRIVACY POLICY SCREEN
+         ============================================ -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="btn_back">Back</string>
+    <string name="last_updated">Last updated: October 2024</string>
+
+    <!-- Section 1 -->
+    <string name="section1_title">1. Information We Collect</string>
+    <string name="section1_description">Paddy Doctor AI collects minimal information necessary to provide our disease detection service. This includes:</string>
+    <string name="bullet_phone">Phone number for authentication</string>
+    <string name="bullet_location">Name and location (village, district) for personalized service</string>
+    <string name="bullet_photos">Photos of paddy leaves you upload for disease detection</string>
+    <string name="bullet_scan_history">Scan history and results you choose to save</string>
+
+    <!-- Section 2 -->
+    <string name="section2_title">2. How We Use Your Information</string>
+    <string name="section2_description">Your information is used solely to:</string>
+    <string name="bullet_disease_detection">Provide accurate disease detection services</string>
+    <string name="bullet_improve_model">Improve our AI model accuracy</string>
+    <string name="bullet_notifications">Send important notifications about crop health</string>
+    <string name="bullet_recommendations">Provide personalized recommendations</string>
+
+    <!-- Section 3 -->
+    <string name="section3_title">3. Data Storage and Security</string>
+    <string name="section3_description">We take data security seriously. All your data is encrypted and stored securely. Your photos are processed through our AI and can be deleted at any time from your saved scans.</string>
+
+    <!-- Section 4 -->
+    <string name="section4_title">4. Data Sharing</string>
+    <string name="section4_description">We do not sell or share your personal information with third parties. Your data is used exclusively for improving paddy disease detection services.</string>
+
+    <!-- Section 5 -->
+    <string name="section5_title">5. Your Rights</string>
+    <string name="section5_description">You have the right to:</string>
+    <string name="bullet_access_data">Access your personal data</string>
+    <string name="bullet_delete_account">Delete your account and all associated data</string>
+    <string name="bullet_opt_out">Opt out of notifications</string>
+    <string name="bullet_export_history">Export your scan history</string>
+
+    <!-- Section 6 -->
+    <string name="section6_title">6. Contact Us</string>
+    <string name="section6_description">If you have questions about this Privacy Policy, please contact us at:</string>
+    <string name="contact_email">support@paddydoctor.com</string>
+
+    <!-- Privacy Policy - Content Descriptions -->
+    <string name="data_collection_icon">Data Collection Icon</string>
+    <string name="usage_icon">Usage Icon</string>
+    <string name="security_icon">Security Icon</string>
+    <string name="sharing_icon">Data Sharing Icon</string>
+    <string name="rights_icon">User Rights Icon</string>
+    <string name="contact_icon">Contact Icon</string>
+    <string name="bullet">Bullet Point</string>
+
+    <!-- ============================================
+         TERMS OF SERVICE SCREEN
+         ============================================ -->
+    <string name="title_terms_of_service">Terms of Service</string>
+
+    <string name="section_terms_1_title">1. Acceptance of Terms</string>
+    <string name="section_terms_1_description">By using Paddy Doctor AI, you agree to these Terms of Service. If you do not agree, please do not use our application.</string>
+
+    <string name="section_terms_2_title">2. Service Description</string>
+    <string name="section_terms_2_description">Paddy Doctor AI provides AI-powered disease detection for paddy (rice) crops. Our service includes:</string>
+    <string name="bullet_disease_identification">Disease identification from leaf photos</string>
+    <string name="bullet_treatment_recommendations">Treatment recommendations</string>
+    <string name="bullet_fertilizer_guidance">Fertilizer guidance</string>
+    <string name="bullet_disease_information_library">Disease information library</string>
+
+    <string name="section_terms_3_title">3. User Responsibilities</string>
+    <string name="section_terms_3_description">You agree to:</string>
+    <string name="bullet_accurate_information">Provide accurate information</string>
+    <string name="bullet_app_paddy_only">Use the app only for paddy crop disease detection</string>
+    <string name="bullet_no_hacking">Not misuse or attempt to hack the service</string>
+    <string name="bullet_keep_credentials_secure">Keep your account credentials secure</string>
+
+    <string name="section_terms_4_title">4. Accuracy Disclaimer</string>
+    <string name="section_terms_4_description">While our AI model achieves 90-98% accuracy, we recommend:</string>
+    <string name="bullet_consult_experts">Consulting with agricultural experts for critical decisions</string>
+    <string name="bullet_multiple_detection_methods">Using multiple detection methods when possible</string>
+    <string name="bullet_agriculture_officers">Following up with local agriculture officers</string>
+    <string name="section_terms_4_disclaimer">Paddy Doctor AI is a diagnostic aid and should not replace professional agricultural advice.</string>
+
+    <string name="section_terms_5_title">5. Limitation of Liability</string>
+    <string name="section_terms_5_description">Paddy Doctor AI is provided "as is" without warranties. We are not liable for crop losses or damages resulting from use of our recommendations. Always verify with local experts.</string>
+
+    <string name="section_terms_6_title">6. Service Availability</string>
+    <string name="section_terms_6_description">We strive for 99% uptime but cannot guarantee uninterrupted service. We may perform maintenance or updates that temporarily affect availability.</string>
+
+    <string name="section_terms_7_title">7. Changes to Terms</string>
+    <string name="section_terms_7_description">We may update these Terms of Service. Continued use of the app after changes constitutes acceptance of new terms.</string>
+
+    <string name="section_terms_8_title">8. Contact Information</string>
+    <string name="section_terms_8_description">For questions about these Terms, contact us at:</string>
+    <string name="contact_email_terms">support@paddydoctor.com</string>
+
+    <!-- Icons Content Descriptions -->
+    <string name="acceptance_terms_icon">Acceptance of Terms Icon</string>
+    <string name="service_description_icon">Service Description Icon</string>
+    <string name="user_responsibility_icon">User Responsibility Icon</string>
+    <string name="disclaimer_icon">Disclaimer Icon</string>
+    <string name="liability_icon">Liability Icon</string>
+    <string name="service_availability_icon">Service Availability Icon</string>
+    <string name="changes_icon">Changes to Terms Icon</string>
+    <string name="availability_icon">Service availability</string>
+
+    <!-- ============================================
+         FERTILIZER DETAILS SCREEN
+         ============================================ -->
+    <string name="title_fertilizer_details">Fertilizer Details</string>
+
+    <!-- Top card -->
+    <string name="fertilizer_npk_label">NPK:</string>
+    <string name="fertilizer_npk_value_sample">Zn 21%</string>
+    <string name="fertilizer_type_label">Type</string>
+
+    <!-- Section titles -->
+    <string name="section_about">About</string>
+    <string name="section_recommended_dosage">Recommended Dosage</string>
+    <string name="section_application_timing">Application Timing</string>
+    <string name="section_how_to_apply">How to Apply</string>
+    <string name="section_benefits">Benefits</string>
+    <string name="section_safety_precautions">Safety Precautions</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_timing_icon">Application timing</string>
+    <string name="cd_benefits_icon">Benefits</string>
+    <string name="cd_safety_icon">Safety precautions</string>
+
+    <!-- Content -->
+    <string name="about_sample_text">Essential micronutrient for paddy, especially in alkaline and calcareous soils.</string>
+    <string name="dosage_value_sample">25 kg per hectare (soil) or 0.5% solution (foliar)</string>
+    <string name="dosage_note_sample">For paddy cultivation</string>
+
+    <string name="timing_basal">Basal</string>
+    <string name="timing_basal_value_sample">25 kg/ha</string>
+    <string name="timing_basal_desc_sample">Before transplanting (soil application)</string>
+
+    <string name="timing_foliar">Foliar</string>
+    <string name="timing_foliar_value_sample">0.5% solution</string>
+    <string name="timing_foliar_desc_sample">30–35 days after transplanting</string>
+
+    <string name="how_to_apply_sample">For soil: Mix with sand and broadcast before final puddling. For foliar: Spray 0.5% solution on leaves.</string>
+
+    <string name="benefit_1_sample">Prevents Khaira disease</string>
+    <string name="benefit_2_sample">Improves tillering</string>
+    <string name="benefit_3_sample">Enhances grain yield</string>
+    <string name="benefit_4_sample">Increases nutrient use efficiency</string>
+
+    <string name="safety_1_sample">Do not exceed recommended dose</string>
+    <string name="safety_2_sample">For foliar spray, apply in evening hours</string>
+    <string name="safety_3_sample">Avoid mixing with alkaline pesticides</string>
+    <string name="safety_4_sample">Wear protective equipment during spraying</string>
+
+
+
+        <!-- Screen title -->
+        <string name="title_paddy_fertilizer_guide">Paddy Fertilizer Guide</string>
+
+        <!-- Info card -->
+        <string name="fertilizer_info_title">Fertilizer for Paddy Only</string>
+        <string name="fertilizer_info_desc">These recommendations are specifically for paddy (rice) crops at different growth stages.</string>
+
+        <!-- Section header -->
+        <string name="common_fertilizers">Common Fertilizers</string>
+
+        <!-- Content samples (for RecyclerView demo / placeholders) -->
+        <string name="sample_urea">Urea</string>
+        <string name="sample_npk_urea">NPK: 46-0-0</string>
+        <string name="sample_stage_urea">Tillering &amp; Panicle stages</string>
+
+        <string name="sample_dap">DAP</string>
+        <string name="sample_npk_dap">NPK: 18-46-0</string>
+        <string name="sample_stage_dap">Basal application</string>
+
+        <string name="sample_mop">MOP (Potash)</string>
+        <string name="sample_npk_mop">NPK: 0-0-60</string>
+        <string name="sample_stage_mop">Panicle initiation</string>
+
+        <string name="sample_zinc_sulfate">Zinc Sulfate</string>
+        <string name="sample_npk_zinc">NPK: Zn 21%</string>
+        <string name="sample_stage_zinc">Basal or foliar spray</string>
+
+        <!-- Accessibility -->
+        <string name="cd_fertilizer_icon">Fertilizer icon</string>
+        <string name="cd_stage">Growth stage</string>
+
+
+        <!-- Toolbar -->
+        <string name="title_paddy_solutions">Paddy Solutions</string>
+
+        <!-- Top info card -->
+        <string name="solutions_treatment_title">Treatment Solutions</string>
+        <string name="solutions_treatment_subtitle">Effective solutions for common paddy crop problems</string>
+
+        <!-- Section headers -->
+        <string name="solutions_chemical">Chemical Solutions</string>
+        <string name="solutions_organic">Organic Solutions</string>
+        <string name="solutions_field_tips">Field Management Tips</string>
+
+        <!-- Chemical cards -->
+        <string name="chem_1_title">Tricyclazole 75 WP</string>
+        <string name="chem_1_desc">For Rice Blast control</string>
+        <string name="chem_1_dose">Dosage: 0.6g per liter of water\nSpray during early morning or evening</string>
+
+        <string name="chem_2_title">Validamycin 3% L</string>
+        <string name="chem_2_desc">For Sheath Blight control</string>
+        <string name="chem_2_dose">Dosage: 2ml per liter of water\nApply at tillering and booting stages</string>
+
+        <string name="chem_3_title">Copper Oxychloride 50 WP</string>
+        <string name="chem_3_desc">For Bacterial Leaf Blight</string>
+        <string name="chem_3_dose">Dosage: 3g per liter of water\nSpray at 10-day intervals</string>
+
+        <!-- Organic cards -->
+        <string name="org_1_title">Pseudomonas fluorescens</string>
+        <string name="org_1_desc">Natural biocontrol agent</string>
+        <string name="org_1_dose">Application: 10g per kg seed treatment\nOr mix with FYM for soil application</string>
+
+        <string name="org_2_title">Neem Oil</string>
+        <string name="org_2_desc">Natural pest and disease control</string>
+        <string name="org_2_dose">Dosage: 5ml per liter of water\nSpray every 15 days as preventive</string>
+
+        <string name="org_3_title">Trichoderma</string>
+        <string name="org_3_desc">Fungal disease suppression</string>
+        <string name="org_3_dose">Application: Mix with compost or soil\nApply before transplanting</string>
+
+        <!-- Tips (use bullet in string to keep layout simple) -->
+
+        <string name="tip_4">• Avoid excessive nitrogen fertilizer application</string>
+        <string name="tip_5">• Ensure proper spacing between plants for air circulation</string>
+
+        <!-- Accessibility -->
+        <string name="cd_section_icon">Section icon</string>
+
+    </resources>
+
+
+

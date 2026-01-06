@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutFertilizerRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="18dp">
+
+    <FrameLayout
+        android:id="@+id/frameIcon"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_icon_circle_lavender"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/ivFertilizerIcon"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cd_fertilizer_icon"
+            android:src="@drawable/ic_water_drop_24"
+            app:tint="@color/icon_purple" />
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/ivChevron"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:contentDescription="@string/cd_open_details"
+        android:src="@drawable/ic_chevron_right"
+        app:tint="@color/chevron_tint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <TextView
+        android:id="@+id/tvFertilizerName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:fontFamily="sans-serif-black"
+        android:text="@string/sample_urea"
+        android:textColor="@color/brand_green_dark"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/frameIcon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ivChevron" />
+
+    <TextView
+        android:id="@+id/tvFertilizerNpk"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/sample_npk_urea"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/frameIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvFertilizerName"
+        app:layout_constraintEnd_toStartOf="@id/ivChevron" />
+
+    <ImageView
+        android:id="@+id/ivStageIcon"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/cd_stage"
+        android:src="@drawable/ic_calendar_month"
+        app:tint="@color/brand_green"
+        app:layout_constraintStart_toEndOf="@id/frameIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvFertilizerNpk" />
+
+    <TextView
+        android:id="@+id/tvFertilizerStage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/sample_stage_urea"
+        android:textColor="@color/brand_green"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/ivStageIcon"
+        app:layout_constraintTop_toBottomOf="@id/tvFertilizerNpk"
+        app:layout_constraintEnd_toStartOf="@id/ivChevron" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

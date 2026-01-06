@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================
+         OTP
+         ============================================ -->
+    <style name="OtpBox" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:inputType">number</item>
+        <item name="android:maxLength">1</item>
+        <item name="android:background">@drawable/otp_bg</item>
+    </style>
+
+    <!-- ============================================
+         LANGUAGE SCREEN
+         ============================================ -->
+    <style name="Widget.LanguageCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardUseCompatPadding">false</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- ============================================
+         BUTTONS
+         ============================================ -->
+    <style name="Widget.BrandPrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@null</item>
+        <item name="android:background">@drawable/bg_primary_button</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- ============================================
+         HOME / LIST CARDS
+         ============================================ -->
+    <style name="Widget.HomeOptionCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.DiseaseCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">26dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardUseCompatPadding">false</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.ResultCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">26dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.InnerSoftCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">#F2F3F3</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- ============================================
+         BULLET TEXT (GENERAL)
+         ============================================ -->
+    <style name="Text.BulletItem" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:drawableStart">@drawable/ic_bullet_dot</item>
+        <item name="android:drawablePadding">12dp</item>
+    </style>
+
+    <style name="Text.BulletItemDetails" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:drawableStart">@drawable/ic_bullet_dot</item>
+        <item name="android:drawablePadding">12dp</item>
+    </style>
+
+    <!-- ============================================
+         CHECK ROW (RESULT SCREEN)
+         ============================================ -->
+    <style name="Widget.CheckRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+
+    <style name="Text.CheckItem" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- ============================================
+         SHAPE APPEARANCE
+         ============================================ -->
+    <style name="ShapeAppearance.Pill">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ============================================
+         DETAILS / SOLUTIONS
+         ============================================ -->
+    <style name="Widget.DetailsCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">30dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.AccuracyCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">#F3F5F7</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.SolutionItemCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">#EAF3FF</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- ============================================
+         PROFILE INPUT
+         ============================================ -->
+    <style name="Widget.ProfileInputCard" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">86dp</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/input_border</item>
+    </style>
+
+    <!-- ============================================
+         SETTINGS
+         ============================================ -->
+    <style name="Widget.SettingsCard" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">90dp</item>
+        <item name="cardCornerRadius">30dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+    </style>
+
+    <style name="Widget.SettingsIconBox" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">58dp</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/option_icon_bg</item>
+    </style>
+
+    <!-- ============================================
+         PADDYCROP NAMESPACE (needed by Fertilizer screen XML)
+         ============================================ -->
+    <style name="Widget.PaddyCrop" />
+    <style name="TextAppearance.PaddyCrop" />
+
+    <style name="Widget.PaddyCrop.Card">
+        <item name="android:background">@drawable/bg_card</item>
+    </style>
+
+    <style name="TextAppearance.PaddyCrop.SectionTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/green_text_strong</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.PaddyCrop.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="TextAppearance.PaddyCrop.Bullet">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/green_text_strong</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:drawablePadding">10dp</item>
+        <item name="android:drawableStart">@drawable/ic_bullet_dot</item>
+    </style>
+
+    <style name="TextAppearance.PaddyCrop.BulletOrange">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/orange_text_strong</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:drawablePadding">10dp</item>
+        <item name="android:drawableStart">@drawable/ic_bullet_dot</item>
+    </style>
+    <style name="Widget" />
+    <style name="TextAppearance" />
+    <style name="ShapeAppearance" />
+
+
+    <!-- ============================================
+     PADDY SOLUTIONS (FIX)
+     ============================================ -->
+
+    <!-- Parent namespace style so references like Widget.PaddySolutions.* always resolve -->
+    <style name="Widget.PaddySolutions" />
+
+    <!-- Use this in XML: style="@style/Widget.PaddySolutions.Bullet" -->
+    <style name="Widget.PaddySolutions.Bullet" parent="Widget.PaddySolutions">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+
+
+</resources>
+
+

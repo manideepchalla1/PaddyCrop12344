@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootHome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/home_bg">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/contentHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="26dp"
+            android:paddingBottom="30dp">
+
+            <!-- HERO CARD (bigger + more margin like image) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardHero"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="14dp"
+                app:strokeWidth="0dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="174dp"
+                    android:background="@drawable/bg_hero_gradient">
+
+                    <TextView
+                        android:id="@+id/tvHeroTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="24dp"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginEnd="24dp"
+                        android:fontFamily="sans-serif-black"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/hero_title"
+                        android:textColor="@android:color/white"
+                        android:textSize="32sp" />
+
+                    <TextView
+                        android:id="@+id/tvHeroSubtitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:layout_marginStart="24dp"
+                        android:layout_marginEnd="24dp"
+                        android:layout_marginBottom="22dp"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/hero_subtitle"
+                        android:textColor="#EAF5EE"
+                        android:textSize="16sp" />
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- SCAN BUTTON (more overlap, larger radius, deeper shadow) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardScanCta"
+                android:layout_width="0dp"
+                android:layout_height="96dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="18dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cardHero"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutScanCta"
+                    android:layout_width="match_parent"
+                    android:layout_height="83dp"
+                    android:background="@drawable/bg_hero_gradient"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingStart="26dp"
+                    android:paddingEnd="26dp">
+
+                    <ImageView
+                        android:id="@+id/ivScanIcon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:contentDescription="@string/cd_scan"
+                        android:src="@drawable/ic_scan"
+                        app:tint="@android:color/white" />
+
+                    <TextView
+                        android:id="@+id/tvScanText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="18dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="@string/scan_paddy_disease"
+                        android:textColor="@android:color/white"
+                        android:textSize="24sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Other options (more spacing down like image) -->
+            <TextView
+                android:id="@+id/tvOtherOptions"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="34dp"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/other_options"
+                android:textColor="@color/brand_green_dark"
+                android:textSize="22sp"
+                app:layout_constraintTop_toBottomOf="@id/cardScanCta"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Grid: fix counts using android:*, keep weights on children -->
+            <androidx.gridlayout.widget.GridLayout
+                android:id="@+id/gridOptions"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                app:columnCount="2"
+                app:layout_constraintTop_toBottomOf="@id/tvOtherOptions"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:rowCount="2"
+                app:useDefaultMargins="false">
+
+                <!-- Option 1 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardDiseaseInfo"
+                    style="@style/Widget.HomeOptionCard"
+                    android:layout_width="0dp"
+                    android:layout_height="190dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_marginBottom="18dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <FrameLayout
+                            android:layout_width="88dp"
+                            android:layout_height="88dp"
+                            android:background="@drawable/bg_icon_circle_blue">
+
+                            <ImageView
+                                android:id="@+id/ivDiseaseInfo"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_book_24"
+                                app:tint="@color/icon_blue"
+                                android:contentDescription="@string/cd_disease_info" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvDiseaseInfo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:fontFamily="sans-serif-black"
+                            android:gravity="center"
+                            android:text="@string/paddy_disease_info"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Option 2 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardSolutions"
+                    style="@style/Widget.HomeOptionCard"
+                    android:layout_width="0dp"
+                    android:layout_height="190dp"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginBottom="18dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <FrameLayout
+                            android:layout_width="88dp"
+                            android:layout_height="88dp"
+                            android:background="@drawable/bg_icon_circle_yellow">
+
+                            <ImageView
+                                android:id="@+id/ivSolutions"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_light_bulb"
+                                app:tint="@color/icon_yellow"
+                                android:contentDescription="@string/cd_solutions" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvSolutions"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/solutions"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Option 3 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardFertilizerGuide"
+                    style="@style/Widget.HomeOptionCard"
+                    android:layout_width="0dp"
+                    android:layout_height="190dp"
+                    android:layout_marginEnd="12dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <FrameLayout
+                            android:layout_width="88dp"
+                            android:layout_height="88dp"
+                            android:background="@drawable/bg_icon_circle_purple">
+
+                            <ImageView
+                                android:id="@+id/ivFertilizer"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_water_drop_24"
+                                app:tint="@color/icon_purple"
+                                android:contentDescription="@string/cd_fertilizer_guide" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvFertilizerGuide"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/fertilizer_guide"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Option 4 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardSavedResults"
+                    style="@style/Widget.HomeOptionCard"
+                    android:layout_width="0dp"
+                    android:layout_height="190dp"
+                    android:layout_marginStart="12dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+
+                        <FrameLayout
+                            android:layout_width="88dp"
+                            android:layout_height="88dp"
+                            android:background="@drawable/bg_icon_circle_mint">
+
+                            <ImageView
+                                android:id="@+id/ivSaved"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_history_24"
+                                app:tint="@color/icon_mint"
+                                android:contentDescription="@string/cd_saved_results" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvSavedResults"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/saved_results"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </androidx.gridlayout.widget.GridLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

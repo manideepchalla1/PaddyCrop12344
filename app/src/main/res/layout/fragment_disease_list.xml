@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutDiseaseListRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/home_bg">
+
+    <!-- Top app bar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarDiseases"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@color/brand_green"
+        android:theme="@style/ThemeOverlay.Material3.Dark.ActionBar"
+        app:title="@string/title_paddy_diseases"
+        app:titleTextColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <!-- Content scroll -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollDiseases"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintTop_toBottomOf="@id/toolbarDiseases"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/contentDiseases"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Grid container (2 columns) -->
+            <androidx.gridlayout.widget.GridLayout
+                android:id="@+id/gridDiseases"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:columnCount="2"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:rowCount="2"
+                app:useDefaultMargins="false">
+
+                <!-- CARD 1: Rice Blast -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardDiseaseRiceBlast"
+                    style="@style/Widget.DiseaseCard"
+                    android:layout_width="0dp"
+                    android:layout_height="260dp"
+                    android:layout_marginEnd="10dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivDiseaseRiceBlast"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:background="@drawable/bg_disease_image_top"
+                            android:contentDescription="@string/cd_disease_rice_blast"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="16dp"
+                            android:paddingTop="10dp"
+                            android:paddingEnd="16dp">
+
+                            <TextView
+                                android:id="@+id/tvDiseaseRiceBlastType"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="@string/disease_type_fungal"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="13sp" />
+
+                            <View
+                                android:layout_width="0dp"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <TextView
+                                android:id="@+id/tvDiseaseRiceBlastSeverity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_severity_chip_high"
+                                android:fontFamily="sans-serif-medium"
+                                android:paddingStart="14dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="14dp"
+                                android:paddingBottom="4dp"
+                                android:text="@string/severity_high"
+                                android:textColor="@color/severity_high_text"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvDiseaseRiceBlastName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginBottom="12dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/disease_name_rice_blast"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- CARD 2: Tungro Virus -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardDiseaseTungro"
+                    style="@style/Widget.DiseaseCard"
+                    android:layout_width="0dp"
+                    android:layout_height="260dp"
+                    android:layout_marginStart="10dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivDiseaseTungro"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:background="@drawable/bg_disease_image_top"
+                            android:contentDescription="@string/cd_disease_tungro"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="16dp"
+                            android:paddingTop="10dp"
+                            android:paddingEnd="16dp">
+
+                            <TextView
+                                android:id="@+id/tvDiseaseTungroType"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="@string/disease_type_viral"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="13sp" />
+
+                            <View
+                                android:layout_width="0dp"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <TextView
+                                android:id="@+id/tvDiseaseTungroSeverity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_severity_chip_high"
+                                android:fontFamily="sans-serif-medium"
+                                android:paddingStart="14dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="14dp"
+                                android:paddingBottom="4dp"
+                                android:text="@string/severity_high"
+                                android:textColor="@color/severity_high_text"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvDiseaseTungroName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginBottom="12dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/disease_name_tungro"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- CARD 3: Bacterial Leaf Blight -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardDiseaseBlight"
+                    style="@style/Widget.DiseaseCard"
+                    android:layout_width="0dp"
+                    android:layout_height="260dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginEnd="10dp"
+                    app:layout_columnWeight="1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivDiseaseBlight"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:background="@drawable/bg_disease_image_top"
+                            android:contentDescription="@string/cd_disease_blight"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="16dp"
+                            android:paddingTop="10dp"
+                            android:paddingEnd="16dp">
+
+                            <TextView
+                                android:id="@+id/tvDiseaseBlightType"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="@string/disease_type_bacterial"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="13sp" />
+
+                            <View
+                                android:layout_width="0dp"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <TextView
+                                android:id="@+id/tvDiseaseBlightSeverity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_severity_chip_high"
+                                android:fontFamily="sans-serif-medium"
+                                android:paddingStart="14dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="14dp"
+                                android:paddingBottom="4dp"
+                                android:text="@string/severity_high"
+                                android:textColor="@color/severity_high_text"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvDiseaseBlightName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginBottom="12dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="@string/disease_name_blight"
+                            android:textColor="@color/brand_green_dark"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </androidx.gridlayout.widget.GridLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

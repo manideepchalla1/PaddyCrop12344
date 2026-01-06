@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.paddycrop">
+
+    <!-- Permissions / features -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Launcher -->
+        <activity
+            android:name=".screens.SplashScreen"
+            android:exported="true"
+            android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth / onboarding -->
+        <activity android:name=".screens.SignupActivity" android:exported="false" />
+        <activity android:name=".screens.ResetLinkSentActivity" android:exported="false" />
+        <activity android:name=".screens.EmailVerificationActivity" android:exported="false" />
+        <activity android:name=".screens.ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".screens.Onboarding1Activity" android:exported="false" />
+        <activity android:name=".screens.Onboarding2Activity" android:exported="false" />
+        <activity android:name=".screens.Onboarding3Activity" android:exported="false" />
+        <activity android:name=".screens.LoginActivity" android:exported="false" />
+        <activity android:name=".screens.SelectLanguageActivity" android:exported="false" />
+        <!-- Add these if you have them (recommended for your project) -->
+        <activity android:name=".screens.SettingsActivity" android:exported="false" />
+        <activity android:name=".screens.PrivacyPolicyActivity" android:exported="false" />
+        <activity android:name=".screens.TermsOfServiceActivity" android:exported="false" />
+        <activity android:name=".screens.FertilizerDetailsActivity" android:exported="false" />
+        <activity android:name=".screens.MainActivity" android:exported="false" />
+
+        <activity android:name=".screens.SavedScansActivity" />
+        <activity android:name=".screens.EditProfileActivity" />
+        <activity android:name=".screens.FertilizerGuideActivity" />
+        <activity android:name=".screens.PaddySolutionsActivity" />
+        <activity android:name=".screens.DiseaseDetailsActivity" />
+
+        <!-- your MainActivity should already be here -->
+    </application>
+
+
+
+
+</manifest>

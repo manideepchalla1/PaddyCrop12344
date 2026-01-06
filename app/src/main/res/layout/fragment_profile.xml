@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutProfileRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/home_bg">
+
+    <!-- Green curved header background -->
+    <View
+        android:id="@+id/viewProfileHeaderBg"
+        android:layout_width="0dp"
+        android:layout_height="260dp"
+        android:background="@drawable/bg_profile_header"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Header content -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/ivProfileAvatar"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="38dp"
+        android:src="@drawable/ic_profile_placeholder_24"
+        android:contentDescription="@string/cd_profile_photo"
+        app:civ_border_width="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvProfileName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginTop="48dp"
+        android:fontFamily="sans-serif-black"
+        android:text="@string/sample_profile_name"
+        android:textColor="@android:color/white"
+        android:textSize="28sp"
+        app:layout_constraintStart_toEndOf="@id/ivProfileAvatar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvProfileLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="sans-serif"
+        android:text="@string/sample_profile_location"
+        android:textColor="#E6FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/tvProfileName"
+        app:layout_constraintTop_toBottomOf="@id/tvProfileName"
+        app:layout_constraintEnd_toEndOf="@id/tvProfileName" />
+
+    <TextView
+        android:id="@+id/tvProfilePhone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="sans-serif"
+        android:text="@string/sample_profile_phone"
+        android:textColor="#E6FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/tvProfileName"
+        app:layout_constraintTop_toBottomOf="@id/tvProfileLocation"
+        app:layout_constraintEnd_toEndOf="@id/tvProfileName" />
+
+    <!-- Options container (white, rounded, shadow) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardProfileOptionsContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginTop="170dp"
+        android:layout_marginBottom="96dp"
+        app:cardCornerRadius="34dp"
+        app:cardElevation="10dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/layoutProfileOptionsContent"
+            android:layout_width="match_parent"
+            android:layout_height="517dp"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="18dp">
+
+            <include
+                android:id="@+id/rowSavedScans"
+                layout="@layout/item_profile_saved_scans" />
+
+            <include
+                android:id="@+id/rowEditProfile"
+                layout="@layout/item_profile_edit_profile" />
+
+            <include
+                android:id="@+id/rowSettings"
+                layout="@layout/item_profile_settings" />
+
+            <include
+                android:id="@+id/rowHelpFaq"
+                layout="@layout/item_profile_help" />
+
+
+            <!-- Logout row -->
+            <LinearLayout
+                android:id="@+id/layoutLogoutRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingTop="18dp"
+                android:paddingBottom="8dp">
+
+                <ImageView
+                    android:id="@+id/ivLogout"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@string/cd_logout"
+                    android:src="@drawable/ic_logout"
+                    app:tint="@color/logout_red" />
+
+                <TextView
+                    android:id="@+id/tvLogout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/action_logout"
+                    android:textColor="@color/logout_red"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
